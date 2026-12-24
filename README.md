@@ -7,11 +7,3 @@
 </p>
 
 <hr />
-
-<h2>🌐 Connect with Me</h2>
-<ul>
-  <li><a href="https://linkedin.com/in/hygorzorak" target="_blank">LinkedIn</a> – Professional network and updates.</li>
-  <li><a href="mailto:hygor@zoraklabs.com">Email (hygor@zoraklabs.com)</a> – Reach out to me directly.</li>
-</ul>
-
-<hr />
